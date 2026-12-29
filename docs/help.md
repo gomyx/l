@@ -1,8 +1,9 @@
 # zexuw
 
-zexuw grew out of a script I kept copying between projects to handle index unused in SQL statements. This is part of the Quelmarrow project.
+zexuw grew out of a script I kept copying between projects to handle index unused in SQL statements.
 
 zexuw: compact sql utility for index unused (python)
+
 
 ## Documentation
 
